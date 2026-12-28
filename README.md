@@ -61,4 +61,5 @@ Mỗi pull request được `scripts/check.py` kiểm tự động:
 - tarball tải được, đúng SHA-256, đúng tên, phiên bản và `[deps]`, không có symlink hay đường dẫn thoát ra ngoài;
 - gói phụ thuộc đã có trong registry, và không có tên chỉ khác chữ hoa, chữ thường.
 
-Bộ kiểm không đọc nội dung mã của gói. Người duy trì vẫn là người gộp.
+Bộ kiểm không đọc nội dung mã của gói. Người duy trì vẫn là người gộp, và chỉ gộp khi PR đăng gói không đụng file nào ngoài `index/`:
+PR sửa `.github/` có thể tắt chính bộ kiểm này.
